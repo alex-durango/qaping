@@ -151,9 +151,9 @@ estimate before filing a round.
 Qaping has its own credit balance and subscription. Credits from another product
 do not pay for a Qaping playtest.
 
-New accounts receive **80 free Qaping credits** — enough for **one 40-minute
-playtest with one player**. No credit card is required. After that, [subscribe or buy credits](https://qaping.dev/#pricing)
-before starting a round.
+New accounts start with zero playtest credits. [Subscribe or buy credits](https://qaping.dev/#pricing)
+before submitting a round for Qaping playtesters. Your agent shows the estimated
+credit cost before submitting.
 
 ## Documentation and support
 
